@@ -25,7 +25,7 @@ Beim allerersten Start einer heruntergeladenen Datei kann Windows SmartScreen fr
 | `komma-update.json.sig` | Ed25519-Signatur des Manifests |
 
 Öffentlicher Update-Schlüssel (in Komma einkompiliert):
-`lSjiWo8v16BbltIoIQSkstuoW+1y+DgW25i9tIYi1sY=`
+`6Tup6yVJ+qWoqCN6bU6Fp0rKdNZeqqPUIUgQpaB5Kt0=`
 
 ## Datenschutz
 
